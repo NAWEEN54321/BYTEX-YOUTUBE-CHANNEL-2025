@@ -1,0 +1,27 @@
+<!doctype html>
+
+<html lang="si">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>YouTube Button Example</title>
+  <style>
+    :root{--yt-red:#FF0000;--btn-bg:#ffffff;--btn-border:#e5e5e5}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;display:flex;align-items:center;justify-content:center;min-height:100vh;background:#f7f7f7;margin:0}
+    .yt-button{display:inline-flex;align-items:center;gap:12px;padding:10px 16px;border-radius:8px;background:var(--btn-bg);border:1px solid var(--btn-border);box-shadow:0 6px 18px rgba(20,20,20,0.06);text-decoration:none;color:#111;font-weight:600}
+    .yt-logo{width:28px;height:20px;display:inline-block}
+    .yt-text{font-size:15px}
+    .yt-button:focus{outline:3px solid rgba(255,0,0,0.12);outline-offset:3px}
+    /* optional hover effect */
+    .yt-button:hover{transform:translateY(-2px);transition:transform .15s ease}
+  </style>
+</head>
+<body>  <!-- YouTube button linking to the user's channel -->  <a class="yt-button" href="https://youtube.com/@aviatorcrashtipslankagamep-i5v?si=Il7DuNeshgZ3iUMg" target="_blank" rel="noopener noreferrer" aria-label="Open YouTube channel in a new tab">
+    <!-- Inline SVG of YouTube play icon inside rounded rectangle -->
+    <svg class="yt-logo" viewBox="0 0 24 16" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+      <rect width="24" height="16" rx="4" fill="#FF0000"></rect>
+      <path d="M9.2 11.2V4.8L15.2 8l-6 3.2z" fill="#fff"></path>
+    </svg><span class="yt-text">Visit our YouTube channel</span>
+
+  </a></body>
+</html>
